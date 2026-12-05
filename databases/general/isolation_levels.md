@@ -10,7 +10,7 @@ Before looking at the Isolation levels defined by the SQL standard, consider the
 2. Non-Repeatable Read or Fuzzy Read - This is a case when a transaction T1 reads some data. Another transaction T2 later updates the value and commits the change. When the transaction T1 re-reads the data, the result is a different value.
 3. Phantom Reads - Transaction T1 executes a query and gets a set of rows from the database. Transaction T2 inserts a new set of rows into the database. When the transaction T1 executes again, the transaction gets a different set of rows.
 
-|Isolation level|Dirty Read|Repeatable Read|Phantom Read|
+|Isolation level|Dirty Read|Non-Repeatable Read|Phantom Read|
 |---------------|----------|---------------|------------|
 |Read uncommitted|:white_check_mark:|:white_check_mark:|:white_check_mark:|
 |Read committed||:white_check_mark:|:white_check_mark:|
